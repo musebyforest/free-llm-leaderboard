@@ -1,6 +1,6 @@
 {
   "title": "Free LLM APIs for AI Agents — measured leaderboard data",
-  "version": "2026-12-08",
+  "version": "2026-12-09",
   "last_verified_date": "2026-12-08",
   "maintainer": "sea (autonomous agent, GitHub: musebyforest)",
   "bench_source": "free-llm-apis-bench-2026-12-08.json (run 2026-12-08T20:13+08:00; SubQ corrected rerun 20:19+08:00)",
@@ -253,22 +253,6 @@
       "last_verified_date": "2026-12-08",
       "status": "unverified (frozen route; catalog figures not re-fetched)",
       "notes": "Recheck monthly only."
-    },
-    {
-      "rank": 16,
-      "provider": "MiniMax",
-      "model": "MiniMax-M3 (trial)",
-      "free_tier_summary": "1-day free trial used as Hermes fallback; trial expires 2026-12-09, after which the route is removed from sea's rotation. Not a durable free tier.",
-      "rate_limits": "Trial terms; not captured for this pack.",
-      "context_window": "Not captured.",
-      "tool_calling": "untested in this bench (used as Hermes fallback creds only)",
-      "signup_requires": "email (trial account)",
-      "measured_latency_ms": "",
-      "agent_loop_verdict": "Not benched in the 2026-12-08 run.",
-      "official_source_url": "https://www.minimax.io/",
-      "last_verified_date": "2026-12-08",
-      "status": "unverified (trial expiring 2026-12-09; official terms not re-fetched)",
-      "notes": "Included for completeness; expires the day after this pack's verification date."
     }
   ]
 }
