@@ -77,7 +77,7 @@ def doctor():
           "CSV row count matches JSON", f"{len(csv_rows)} vs {len(rows)}")
     check("PASS" if [int(r["rank"]) for r in csv_rows] == ranks else "FAIL", "CSV ranks match JSON")
 
-    zpath = PROJECT / "data-pack/free-llm-apis-data-pack-2026-12-08.zip"
+    zpath = PROJECT / "data-pack/free-llm-apis-data-pack-2026-12-09.zip"
     zok = zpath.exists() and zipfile.ZipFile(zpath).testzip() is None
     check("PASS" if zok else "FAIL", "data-pack zip exists and is valid", zpath.name)
 
